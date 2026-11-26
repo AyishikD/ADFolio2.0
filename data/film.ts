@@ -70,15 +70,15 @@ export const origins = {
 export const call = {
   chapter: "II · The Call",
   role: "System Engineer",
-  org: "Tata Consultancy Services · Kolkata",
+  org: "Global IT Services MNC · Kolkata",
   when: "Jan 2026 — Present",
   stats: [
-    { value: 3, decimals: 0, suffix: "", label: "Generative AI PoCs built for enterprise clients", accent: false },
-    { value: 70, decimals: 0, suffix: "%", label: "approx. reduction in manual processing time", accent: true },
+    { value: 3, decimals: 0, suffix: "", label: "Generative AI proofs of concept delivered", accent: false },
+    { value: 3, decimals: 0, suffix: "", label: "solution areas: conversational AI, automation, data integration", accent: true },
   ],
   lines: [
     "Conversational AI, workflow automation and enterprise data integration.",
-    "Generative AI with Claude and Python, integrated with PeopleSoft.",
+    "Built with Claude and Python, integrated with enterprise systems.",
   ],
 };
 
@@ -169,7 +169,7 @@ export const trials = {
   chapter: "The Trials",
   hero: {
     value: "2nd",
-    label: "TCS AI Friday · Kolkata",
+    label: "Company-wide AI Challenge · Kolkata",
     sub: "Secured second place",
   },
   rows: [

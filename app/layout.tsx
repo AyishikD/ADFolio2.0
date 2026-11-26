@@ -20,7 +20,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: `${site.name} — ${site.role}`,
   description:
-    "System Engineer at Tata Consultancy Services. Builder of fast systems: lock-free matching engines, memory engines for AI agents, LLM safety pipelines. A portfolio that plays like a film.",
+    "Software engineer building AI agent infrastructure. Builder of fast systems: lock-free matching engines, memory engines for AI agents, LLM safety pipelines. A portfolio that plays like a film.",
   metadataBase: new URL(site.url),
   openGraph: {
     title: `${site.name} — ${site.role}`,
